@@ -1,0 +1,6 @@
+Rule_ID,Interface,Source,Destination,Protocol,Port,Action,Log,Result
+1,LAN,10.10.10.0/24,10.10.20.10,TCP,443,Pass,Enabled,Allowed
+2,VPN,10.10.30.0/24,10.10.20.10,TCP,443,Pass,Enabled,Allowed
+3,DMZ,10.10.20.0/24,10.10.10.0/24,Any,Any,Block,Enabled,Blocked
+4,WAN,Any,This_Firewall,Any,Any,Block,Enabled,Blocked
+5,LAN,10.10.10.0/24,10.10.10.1,TCP,443,Pass,Enabled,Allowed

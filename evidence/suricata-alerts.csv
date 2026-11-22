@@ -1,0 +1,5 @@
+Timestamp,Interface,Action,SID,Severity,Source,Destination,Proto,Event
+2026-10-14T19:12:08-03:00,LAN,blocked,1000003,2,10.10.10.20,10.10.20.10:80,TCP,Possible SQL injection
+2026-10-14T19:14:31-03:00,DMZ,blocked,1000004,2,10.10.10.20,10.10.20.10:80,TCP,Blocked HTTP test signature
+2026-10-14T19:17:44-03:00,DMZ,alert,1000002,2,10.10.20.20,10.10.10.0/24,TCP,SMB lateral movement attempt
+2026-10-14T19:21:09-03:00,WAN,alert,1000001,3,203.0.113.44,10.10.20.10:22,TCP,SSH connection attempt

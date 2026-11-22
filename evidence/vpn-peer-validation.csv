@@ -1,0 +1,4 @@
+Timestamp,Peer,VPN_Address,Handshake_Status,Allowed_Destination,Test,Result
+2026-10-14T19:31:12-03:00,lab-admin,10.10.30.2,Established,10.10.20.10:443,HTTPS request,Success
+2026-10-14T19:32:03-03:00,lab-admin,10.10.30.2,Established,10.10.10.50:445,SMB connection,Blocked
+2026-10-14T19:33:19-03:00,lab-admin,10.10.30.2,Established,10.10.20.10:22,SSH connection,Blocked
