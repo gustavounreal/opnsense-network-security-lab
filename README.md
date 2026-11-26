@@ -11,25 +11,6 @@ Laboratorio demonstrativo de seguranca de rede criado para evidenciar a operacao
 
 ## Topologia
 
-```text
-+----------------------------+
-| Internet / Lab externo     |
-+-------------+--------------+
-              |
-              | WAN
-+-------------v--------------+
-| OPNsense 25.1              |
-| Firewall + Suricata        |
-| VPN WireGuard               |
-+------+------+------+-------+
-       |      |      |
-       |LAN   |DMZ   |VPN
-+------v--+ +v------v+ +v---------+
-| Usuários | | Web Lab | | Remoto  |
-| 10.10.10 | |10.10.20 | |10.10.30 |
-+---------+ +---------+ +----------+
-```
-
 ![Topologia do laboratorio](docs/topologia.png)
 
 | Segmento | Rede | Funcao |
