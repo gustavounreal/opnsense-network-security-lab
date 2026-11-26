@@ -85,15 +85,17 @@ Os parametros usados no laboratorio estao em [`configs/wireguard-policy.md`](con
 
 ### Evidencia visual
 
-- **Print 1:** painel de regras e interfaces do OPNsense.
-- **Print 2:** alertas Suricata em IDS/IPS durante os testes controlados.
-- **Print 3:** status da VPN e peer conectado.
+- **Print 1 — Regras do firewall:** confirmacao das politicas LAN, VPN, DMZ e OPNsense.
 
-Os arquivos devem ser armazenados em `docs/` com nomes:
+  ![Regras do firewall OPNsense](evidence/imagens/opnsense-firewall.png)
 
-- `opnsense-firewall.png`
-- `suricata-alertas.png`
-- `wireguard-peer.png`
+- **Print 2 — Alertas Suricata:** alertas dos SIDs 1000001 a 1000004 durante os testes controlados.
+
+  ![Alertas Suricata no OPNsense](evidence/imagens/suricata-alertas.png)
+
+- **Print 3 — WireGuard:** status conectado do peer `lab-admin` e destinos permitidos.
+
+  ![Peer WireGuard no OPNsense](evidence/imagens/wireguard-peer.png)
 
 ### Evidencias tabulares
 
